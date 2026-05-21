@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #efefef;
+}
+
+/* Galvene */
+
+header {
+    background-color: white;
+    border-bottom: 1px solid gray;
+}
+
+.augseja-josla {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.meklesana {
+    padding: 8px;
+}
+
+/* Galvenā sadaļa */
+
+.galvena-sekcija {
+    display: flex;
+    background-color: white;
+    padding: 40px;
+}
+
+.galvenais-teksts {
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+.galvena-bilde {
+    width: 50%;
+    background-color: #dddddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 250px;
+}
+
+/* Pogas */
+
+.poga-dzeltena {
+    padding: 12px 20px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #f0cf88;
+}
+
+.poga-zila {
+    padding: 12px 20px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #b9c9ea;
+}
+
+.poga-rozā {
+    padding: 12px 20px;
+    border: none;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #f0c4c4;
+}
+
+/* Ziņu sadaļa */
+
+.zinu-sekcija {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    background-color: white;
+}
+
+.zinu-kartite {
+    width: 33%;
+}
+
+.attela-lauks {
+    height: 150px;
+    border: 1px solid gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.zinu-kartite {
+    margin-bottom: 10px;
+}
+
+/* Reklāma */
+
+.reklamas-sekcija {
+    text-align: center;
+    background-color: #dbe8d5;
+    padding: 70px 20px;
+    margin-bottom: 30px;
+    font-size: 38px;
+}
+
+/* Slaideris */
+
+.slaideris {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.slaidera-bilde {
+    width: 80%;
+    height: 350px;
+    background-color: #dddddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#ieprieksejaPoga,
+#nakamaPoga {
+    padding: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Saturs */
+
+.saturs {
+    background-color: white;
+    padding: 40px;
+    font-size: 40px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #cccccc;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Kājene */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: #efe2b7;
+    padding: 40px;
+}
+
+.kajenes-kolonna {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    margin-bottom: 5px;
+    color: black;
+}
+
+/* Autors */
+
+.autors {
+    text-align: center;
+    background-color: #f0d8b5;
+    padding: 15px;
+}
